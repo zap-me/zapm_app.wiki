@@ -50,9 +50,15 @@ Now in the merchant app go to settings and click the `Scan Api Key` button
 
 Your primary merchant app device is now configured.
 
+When you connect your primary device to your merchant portal account it will set the accounts wallet address. You will see the wallet address in the footer of the merchant portal like so:
+
+![](https://i.imgur.com/bVBLy07.png)
+
 # Extra Devices
 
 If you have other devices that you wish to install the merchant app on they will be configured as secondary devices. Secondary devices do not have recovery words, they only have the wallet address of the primary device. Secondary devices cannot send funds from your account, they can only direct customers to send funds into your account.
+
+Before adding secondary devices you **must** have configured a primary device so that the merchant portal account wallet address is set.
 
 ## Create a **non** admin api key
 
